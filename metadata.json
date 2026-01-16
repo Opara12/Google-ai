@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Gemini-Powered Portfolio Engine",
+  "description": "A high-performance personal portfolio featuring an interactive AI guide and Vision Board generator powered by Gemini 3 Flash and Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
